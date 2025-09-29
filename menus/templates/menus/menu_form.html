@@ -1,0 +1,11 @@
+{% extends 'menus/index.html' %}
+
+{% block content %}
+<h2>Formulario</h2>
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+
+    {{ form }}
+    <button>Crear</button>
+</form>
+{% endblock %}
